@@ -16,7 +16,7 @@ Start the development server:
 npm run dev
 ```
 
-Open [https://localhost:3000] (https://localhost:3000) in your browser to view the project.
+Open `(https://localhost:3000)` in your browser to view the project.
 
 ##Adding a Post
 
