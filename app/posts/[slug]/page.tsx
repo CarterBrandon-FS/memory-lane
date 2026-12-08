@@ -29,6 +29,14 @@ export default async function Post({
         <p className="text-gray-400 mb-8 border-b border-gray-700 pb-4">
           {post.date}
         </p>
+        {/* image displayed here */}
+        {post.image && (
+          <img
+            src={post.image}
+            alt={post.title}
+            className="w-full rounded-lg mb-10"
+          />
+        )}
 
         <div className="text-gray-200 leading-relaxed whitespace-pre-wrap">
           {post.content}
